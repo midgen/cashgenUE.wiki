@@ -14,5 +14,4 @@ Cashgen is not a voxel engine. Terrains are heightmap-based (so no caves) and at
 * LOD levels with dithered blending
 * Per LOD collision/tesselation options
 * Simple hydraulic (droplet) erosion
-* Tesselation support
 * My terrible material skills :)
